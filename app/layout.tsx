@@ -21,6 +21,11 @@ export const metadata: Metadata = {
   title: "Ekorinim House, Calabar — Contemporary Hospitality",
   description:
     "Quiet African luxury reservation platform in Calabar, Cross River State. Direct Naira bookings, transparent rates, and curated hospitality.",
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
+  },
 };
 
 export default function RootLayout({

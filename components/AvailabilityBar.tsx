@@ -27,7 +27,7 @@ export function AvailabilityBar() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-soft-white border border-espresso/15 rounded-md p-4 lg:p-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end"
+      className="bg-soft-white border border-espresso/15 rounded-md shadow-sm p-4 sm:p-5 lg:p-6 grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4 items-end"
     >
       <div>
         <label
@@ -85,7 +85,7 @@ export function AvailabilityBar() {
         </select>
       </div>
 
-      <div>
+      <div className="col-span-2 sm:col-span-1">
         <label
           htmlFor="hero-room"
           className="block text-[11px] uppercase tracking-wider text-taupe font-medium mb-1.5"
@@ -106,7 +106,7 @@ export function AvailabilityBar() {
 
       <button
         type="submit"
-        className="w-full py-3 px-5 bg-espresso text-warm-white text-xs uppercase tracking-wider font-medium rounded hover:bg-espresso/90 transition-colors cursor-pointer"
+        className="col-span-2 lg:col-span-1 w-full py-3.5 lg:py-3 px-5 bg-espresso text-warm-white text-xs uppercase tracking-wider font-medium rounded hover:bg-espresso/90 transition-colors cursor-pointer"
       >
         Check Availability
       </button>

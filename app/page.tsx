@@ -25,8 +25,8 @@ export default function HomePage() {
             className="md:hidden object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-espresso/80 via-espresso/35 to-espresso/15" />
-          <div className="relative z-10 max-w-7xl mx-auto h-full px-6 lg:px-12 flex flex-col justify-end pb-16 lg:pb-24">
-            <span className="text-[11px] uppercase tracking-[0.22em] text-cream mb-3">
+          <div className="relative z-10 max-w-7xl mx-auto h-full px-6 lg:px-12 flex flex-col justify-end pb-10 md:pb-16 lg:pb-24">
+            <span className="hidden md:block text-[11px] uppercase tracking-[0.22em] text-cream mb-3">
               Ekorinim House · Calabar
             </span>
             <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] font-medium text-warm-white leading-[1.12] max-w-2xl">
@@ -49,7 +49,7 @@ export default function HomePage() {
         </div>
 
         {/* Availability Search Panel */}
-        <div className="max-w-6xl mx-auto px-6 lg:px-12 -mt-10 lg:-mt-12 relative z-20">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-12 mt-4 md:-mt-10 lg:-mt-12 relative z-20">
           <AvailabilityBar />
         </div>
       </section>
