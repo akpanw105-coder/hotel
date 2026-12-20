@@ -1,0 +1,494 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations — Ekorinim House, Calabar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-white': '#FAF8F4',
+        'cream': '#EAE2D8',
+        'espresso': '#302720',
+        'taupe': '#77675C',
+        'soft-white': '#FFFFFF',
+        'light-primary': '#302720',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EAE2D8',
+        'light-on-primary-container': '#302720',
+        'light-secondary': '#77675C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4EFE8',
+        'light-on-secondary-container': '#302720',
+        'light-surface': '#FAF8F4',
+        'light-surface-dim': '#EAE2D8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4EFE8',
+        'light-surface-container': '#EAE2D8',
+        'light-surface-container-high': '#E1D7CB',
+        'light-on-surface': '#302720',
+        'light-on-surface-variant': '#5D5047',
+        'light-outline': '#77675C',
+        'light-outline-variant': '#DDD3C7',
+        'light-error': '#93000A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#690005',
+        'light-success': '#302720',
+        'light-on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+        'page-margin-desktop': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['42px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: #FAF8F4;
+      color: #302720;
+      font-family: "DM Sans", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-white text-espresso antialiased selection:bg-espresso selection:text-warm-white">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-warm-white/95 border-b border-espresso/10">
+      <div class="max-w-7xl mx-auto px-page-margin lg:px-page-margin-desktop h-16 md:h-20 flex items-center justify-between gap-3 md:gap-6">
+        <a href="../homepage/Homepage.html" class="flex flex-col leading-none min-w-0" aria-label="Ekorinim House, Calabar">
+          <span class="font-display text-[15px] md:text-[19px] font-medium uppercase text-espresso whitespace-nowrap" style="letter-spacing: 0.16em;">Ekorinim House</span>
+          <span class="font-label text-[10px] uppercase text-light-on-surface-variant mt-0.5 md:mt-1" style="letter-spacing: 0.14em;">Calabar · Nigeria</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-7">
+          <a href="../homepage/Homepage.html" class="text-body-md text-espresso/85 hover:text-espresso transition-colors duration-state-change whitespace-nowrap">Home</a>
+          <a href="../homepage/Homepage.html#rooms" class="text-body-md text-espresso/85 hover:text-espresso transition-colors duration-state-change whitespace-nowrap">Rooms &amp; Suites</a>
+          <a href="../homepage/Homepage.html#dining" class="text-body-md text-espresso/85 hover:text-espresso transition-colors duration-state-change whitespace-nowrap">Dining</a>
+          <a href="../homepage/Homepage.html#experiences" class="text-body-md text-espresso/85 hover:text-espresso transition-colors duration-state-change whitespace-nowrap">Experiences</a>
+          <a href="#contact" class="text-body-md text-espresso/85 hover:text-espresso transition-colors duration-state-change whitespace-nowrap">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <button type="button" onclick="toggleConcierge(true)" class="hidden lg:inline-flex items-center gap-2 text-body-sm text-light-on-surface-variant hover:text-espresso transition-colors duration-state-change whitespace-nowrap">
+            <span class="w-1.5 h-1.5 rounded-full bg-espresso"></span>
+            Concierge
+          </button>
+          <a href="../homepage/Homepage.html#rooms" class="inline-flex items-center justify-center min-h-10 px-3.5 md:px-4 py-2 border border-espresso/20 text-espresso text-label-md rounded-sm hover:border-espresso transition-colors whitespace-nowrap">
+            Browse Rooms
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 max-w-7xl mx-auto w-full px-page-margin lg:px-page-margin-desktop py-8 lg:py-10">
+      <!-- Header & State Switcher -->
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-espresso/12 pb-6 mb-8">
+        <div>
+          <p class="text-label-sm uppercase text-light-on-surface-variant mb-1">Direct Reservation · Calabar</p>
+          <h1 class="font-display text-display-md-mobile lg:text-display-md text-espresso">Complete Your Reservation</h1>
+        </div>
+        <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Preview booking states">
+          <button type="button" data-state-btn="form" class="bg-espresso text-soft-white px-3.5 py-2 rounded-sm text-label-md">Booking Form</button>
+          <button type="button" data-state-btn="empty" class="bg-soft-white border border-espresso/15 text-espresso px-3.5 py-2 rounded-sm text-label-md">No Availability</button>
+          <button type="button" data-state-btn="confirmed" class="bg-soft-white border border-espresso/15 text-espresso px-3.5 py-2 rounded-sm text-label-md">Confirmed</button>
+        </div>
+      </div>
+
+      <!-- STATE 1: Booking Form + Live Summary -->
+      <section id="state-form" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pb-8">
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Stay & Room Selection -->
+          <div class="bg-soft-white border border-espresso/12 rounded-sm p-6 space-y-4">
+            <h2 class="font-display text-headline-sm text-espresso">1. Stay &amp; Room Selection</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1">
+                <span class="text-label-sm uppercase text-light-on-surface-variant">Check-in</span>
+                <input id="bk-checkin" type="date" value="2026-12-22" class="w-full min-h-10 px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-md text-espresso tabular-nums">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="text-label-sm uppercase text-light-on-surface-variant">Check-out</span>
+                <input id="bk-checkout" type="date" value="2026-12-25" class="w-full min-h-10 px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-md text-espresso tabular-nums">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="text-label-sm uppercase text-light-on-surface-variant">Room Category</span>
+                <select id="bk-room" class="w-full min-h-10 px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-md text-espresso">
+                  <option value="presidential">Presidential Suite (₦260,000 / night)</option>
+                  <option value="executive" selected>Executive Suite (₦145,000 / night)</option>
+                  <option value="deluxe">Deluxe Room (₦95,000 / night)</option>
+                  <option value="standard">Standard Room (₦68,000 / night)</option>
+                </select>
+              </label>
+              <div class="grid grid-cols-2 gap-3">
+                <label class="flex flex-col gap-1">
+                  <span class="text-label-sm uppercase text-light-on-surface-variant">Guests</span>
+                  <select id="bk-guests" class="w-full min-h-10 px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-md text-espresso">
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="text-label-sm uppercase text-light-on-surface-variant">Rooms</span>
+                  <select id="bk-rooms" class="w-full min-h-10 px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-md text-espresso">
+                    <option value="1" selected>1 Room</option>
+                    <option value="2">2 Rooms</option>
+                    <option value="3">3 Rooms</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Guest Information -->
+          <form id="guest-booking-form" class="bg-soft-white border border-espresso/12 rounded-sm p-6 space-y-5">
+            <h2 class="font-display text-headline-sm text-espresso">2. Guest Information</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1">
+                <span class="text-label-sm uppercase text-light-on-surface-variant">Full name</span>
+                <input id="bk-name" type="text" value="Chidi Nwosu" required class="w-full min-h-10 px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-md text-espresso focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="text-label-sm uppercase text-light-on-surface-variant">Email address</span>
+                <input id="bk-email" type="email" value="chidi.nwosu@example.ng" required class="w-full min-h-10 px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-md text-espresso focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="text-label-sm uppercase text-light-on-surface-variant">Phone / WhatsApp</span>
+                <input type="tel" value="+234 803 412 8890" required class="w-full min-h-10 px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-md text-espresso tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="text-label-sm uppercase text-light-on-surface-variant">Estimated arrival</span>
+                <select class="w-full min-h-10 px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-md text-espresso">
+                  <option>14:00 – 16:00 (Standard Check-in)</option>
+                  <option selected>16:00 – 19:00</option>
+                  <option>After 19:00</option>
+                </select>
+              </label>
+              <label class="sm:col-span-2 flex flex-col gap-1">
+                <span class="text-label-sm uppercase text-light-on-surface-variant">Special requests (optional)</span>
+                <textarea rows="3" placeholder="Airport pickup from Margaret Ekpo International Airport, quiet upper-floor room..." class="w-full px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-md text-espresso focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"></textarea>
+              </label>
+            </div>
+            <div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+              <span class="text-body-sm text-light-on-surface-variant">Pay at hotel or via bank transfer on arrival.</span>
+              <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center min-h-10 px-6 py-2.5 bg-espresso text-soft-white text-label-lg rounded-sm hover:bg-espresso/90 transition-colors whitespace-nowrap">
+                Confirm Reservation
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right: Transparent Naira Summary -->
+        <aside class="lg:col-span-5">
+          <article class="bg-soft-white border border-espresso/15 rounded-sm overflow-hidden">
+            <img id="sumImg" src="images/image_1.png" alt="Executive Suite" class="w-full h-48 object-cover border-b border-espresso/10">
+            <div class="p-6 space-y-4">
+              <div class="flex items-baseline justify-between gap-3 border-b border-espresso/12 pb-4">
+                <div>
+                  <span class="text-label-sm uppercase text-light-on-surface-variant block">Selected Room</span>
+                  <h3 id="sumTitle" class="font-display text-headline-md text-espresso">Executive Suite</h3>
+                </div>
+                <span id="sumRate" class="text-label-lg text-espresso tabular-nums whitespace-nowrap">₦145,000 / night</span>
+              </div>
+
+              <dl class="grid grid-cols-2 gap-3 text-body-sm border-b border-espresso/12 pb-4">
+                <div>
+                  <dt class="text-label-sm uppercase text-light-on-surface-variant">Check-in</dt>
+                  <dd id="sumCheckin" class="text-body-md text-espresso tabular-nums">2026-12-22</dd>
+                </div>
+                <div>
+                  <dt class="text-label-sm uppercase text-light-on-surface-variant">Check-out</dt>
+                  <dd id="sumCheckout" class="text-body-md text-espresso tabular-nums">2026-12-25</dd>
+                </div>
+              </dl>
+
+              <div class="space-y-2 text-body-sm">
+                <div class="flex justify-between text-light-on-surface-variant tabular-nums">
+                  <span id="sumCalcLabel">3 nights × 1 room × ₦145,000</span>
+                  <span id="sumSubtotal">₦435,000</span>
+                </div>
+                <div class="flex justify-between text-light-on-surface-variant tabular-nums">
+                  <span>VAT &amp; Cross River Tourism Levy (12.5%)</span>
+                  <span id="sumTax">₦54,375</span>
+                </div>
+                <div class="flex justify-between text-title-md text-espresso pt-2 border-t border-espresso/12 tabular-nums">
+                  <span>Total Amount</span>
+                  <span id="sumTotal">₦489,375</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </aside>
+      </section>
+
+      <!-- STATE 2: No Available Rooms -->
+      <section id="state-empty" hidden class="max-w-2xl mx-auto py-12 text-center bg-soft-white border border-espresso/15 rounded-sm p-8 mb-8 space-y-4">
+        <h2 class="font-display text-headline-lg text-espresso">No rooms available for these dates</h2>
+        <p class="text-body-md text-light-on-surface-variant max-w-prose mx-auto">
+          All suites are currently reserved for your selected dates. Please adjust your dates or ask our concierge to place you on a priority waitlist.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3 pt-2">
+          <button type="button" data-state-btn="form" class="min-h-10 px-5 py-2 bg-espresso text-soft-white rounded-sm text-label-lg">Adjust Dates</button>
+          <button type="button" onclick="toggleConcierge(true)" class="min-h-10 px-5 py-2 border border-espresso/25 text-espresso rounded-sm text-label-lg">Ask Concierge</button>
+        </div>
+      </section>
+
+      <!-- STATE 3: Booking Confirmed -->
+      <section id="state-confirmed" hidden class="max-w-2xl mx-auto bg-soft-white border border-espresso/15 rounded-sm p-8 mb-8 space-y-6">
+        <div class="flex flex-wrap items-start justify-between gap-4 border-b border-espresso/12 pb-6">
+          <div>
+            <span class="inline-flex items-center px-2.5 py-1 rounded-sm bg-espresso text-soft-white text-label-sm mb-2">Confirmed</span>
+            <h2 id="confGreeting" class="font-display text-headline-lg text-espresso">We look forward to welcoming you, Chidi.</h2>
+          </div>
+          <div class="text-right">
+            <span class="text-label-sm uppercase text-light-on-surface-variant block">Reference</span>
+            <span class="text-title-lg text-espresso tabular-nums">EKH-2612-8492</span>
+          </div>
+        </div>
+
+        <dl class="grid grid-cols-2 gap-4 border-b border-espresso/12 pb-6 text-body-sm">
+          <div>
+            <dt class="text-label-sm uppercase text-light-on-surface-variant">Selected Suite</dt>
+            <dd id="confRoom" class="text-body-md text-espresso">Executive Suite (2 Guests)</dd>
+          </div>
+          <div>
+            <dt class="text-label-sm uppercase text-light-on-surface-variant">Total Amount</dt>
+            <dd id="confTotal" class="text-body-md text-espresso tabular-nums">₦489,375</dd>
+          </div>
+          <div>
+            <dt class="text-label-sm uppercase text-light-on-surface-variant">Check-in</dt>
+            <dd id="confCheckin" class="text-body-md text-espresso tabular-nums">2026-12-22 · from 14:00</dd>
+          </div>
+          <div>
+            <dt class="text-label-sm uppercase text-light-on-surface-variant">Check-out</dt>
+            <dd id="confCheckout" class="text-body-md text-espresso tabular-nums">2026-12-25 · by 12:00</dd>
+          </div>
+        </dl>
+
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <span id="confEmail" class="text-body-sm text-light-on-surface-variant">Confirmation sent to chidi.nwosu@example.ng</span>
+          <a href="../homepage/Homepage.html" class="inline-flex items-center justify-center min-h-10 px-5 py-2 bg-espresso text-soft-white rounded-sm text-label-lg">Return to Home</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="contact" class="bg-espresso text-warm-white pt-12 pb-24 mt-auto">
+      <div class="max-w-7xl mx-auto px-page-margin lg:px-page-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-6">
+          <p class="font-display text-[20px] font-medium uppercase text-warm-white leading-none" style="letter-spacing: 0.2em;">Ekorinim House</p>
+          <p class="text-label-sm uppercase text-cream/70 mt-1.5 mb-3" style="letter-spacing: 0.16em;">Calabar · Cross River State, Nigeria</p>
+          <p class="text-body-sm text-cream/80">Plot 14, Ekorinim Layout (Sample Address), Calabar</p>
+        </div>
+        <div class="md:col-span-6 flex items-center md:justify-end">
+          <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="text-body-sm text-cream/90 hover:text-soft-white border-b border-cream/40 pb-0.5">
+            Need assistance? Message Reception on WhatsApp
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Discreet Floating Hotel Concierge Launcher -->
+  <div class="fixed bottom-5 right-5 z-50">
+    <button id="conciergeLauncher" type="button" onclick="toggleConcierge(true)" aria-expanded="false" class="inline-flex items-center gap-2 min-h-10 px-4 py-2 bg-espresso text-soft-white border border-warm-white/15 rounded-sm shadow-sm">
+      <svg class="w-4 h-4 text-cream shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z"></path>
+      </svg>
+      <span class="text-label-md whitespace-nowrap">Hotel Concierge</span>
+    </button>
+  </div>
+
+  <!-- Compact Hotel Concierge Panel -->
+  <aside id="conciergePanel" aria-label="Ekorinim House Hotel Concierge" class="hidden fixed bottom-5 right-4 sm:right-5 z-50 w-[calc(100vw-2rem)] max-w-[340px] bg-soft-white border border-espresso/15 rounded-sm overflow-hidden shadow-md">
+    <div class="bg-espresso text-warm-white px-4 py-3 flex items-center justify-between gap-3">
+      <div>
+        <p class="text-title-md text-warm-white leading-tight">Hotel Concierge</p>
+        <p class="text-body-sm text-cream/75">Ekorinim House · Front Desk</p>
+      </div>
+      <button type="button" onclick="toggleConcierge(false)" aria-label="Close concierge" class="w-8 h-8 inline-flex items-center justify-center rounded-sm text-cream/80 hover:text-soft-white">✕</button>
+    </div>
+    <div id="conciergeMessages" class="p-3.5 max-h-[210px] overflow-y-auto space-y-2.5 bg-warm-white/70">
+      <div class="bg-soft-white border border-espresso/10 rounded-sm p-3 text-body-sm text-espresso">
+        Need help completing your reservation? Ask about airport pickup, check-in hours, or room options.
+      </div>
+    </div>
+    <form onsubmit="handleConciergeSubmit(event)" class="p-3 bg-soft-white border-t border-espresso/10 flex items-center gap-2">
+      <input id="conciergeInput" type="text" placeholder="Ask about your booking..." class="flex-1 min-h-10 px-3 py-2 bg-warm-white border border-espresso/15 rounded-sm text-body-sm text-espresso focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+      <button type="submit" class="min-h-10 px-4 py-2 bg-espresso text-soft-white text-label-md rounded-sm whitespace-nowrap">Send</button>
+    </form>
+  </aside>
+
+  <script data-stitch-original-script="8c581ec64cdd5395===../../images/room_presidential_suite.jpg|||afc833d7f9fee2e9===../../images/room_executive_suite.jpg|||c1f420005ac5ad48===../../images/room_deluxe.jpg|||c8d1c8c64d42de83===../../images/room_standard.jpg">
+    const ROOM_DATA = {
+      presidential: { title: 'Presidential Suite', rate: 260000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCWq6Dt1HRYapTU_w8f2kLktWb5KcilLOoHkKbAHiCJgGLaRKoNsrA9PfOzspITjGW3Cw43B6oU24FJd7n2HEEKW9ptS6jswVV73V7istc0oMB7YcCgrgxxVD-NCZRtY2LWTBfVZE2Z5WeD_iQ--uiGwubqFr6dkdIRxMQANhdsDax3nIxo7ceQEP2suJwpnKKT184pfJTYM6ldfMGRRvMJrH8hGpiTdWNO17YABtfD5I88R9cwdSwpslG2h5z9AdAQeA' },
+      executive: { title: 'Executive Suite', rate: 145000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCgmj6KxTQZTBLHk3x0zQIgr1Sa97eGyObeoGlWDEmHtc9qbvI-HMM8JNu8X1tPd1Ljt8owkYew5GK4wVvU-BWfN1or6x_UbTO6Lq5tpXCN0yiMmZK7z9oO9EMSkHMUagJSePtNGtvhaEmJgdV6G47fubIBL7RUU8dhZ7JxUhqj_MYcKgwV0ISRP7zmC3YFaSGgF5aKXRKUxXBkHqw7qvT-r0wFP_ngSvvcgiKFt_DxZNQklRr_Uh_KfzUacZC6zw' },
+      deluxe: { title: 'Deluxe Room', rate: 95000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC4jtkmA-nGWy_wFxdZZ0Tov3JIhjwgQx9kfaLDF4mh5FmUnWQtcSqjyUfBFtg0tGOamifSYt8qwmJrMIlhapacTPi-AwDMA4XEesIlmZ1-3aPGgeANs7lxxntHHPwE0lezrfkL-Db-W1kTx_Y_Z2X-_lQPhhKC_G7OWL3Rt1vTepMC9Zz9mlyIcKaluzCsnEAT4zSDF2BQUMP5t21dHs6zarYBBf2FJ65fM9LWdOIfQ78zMIyT' },
+      standard: { title: 'Standard Room', rate: 68000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDtSpSS_3cvJ8ibxNrL2rs5pAwH1qBUz-yAKDbOq0T-Dz6lhwA3F_1C2Spe5XAAMplSAupvb6qM6n9DxTPInLwsJiCU-_udkzlnG098Pen78rlFpHsndjkr-GddJJaDCxxgrEI-HltXzAq_leiRVdK8pMAamsJLnrPIu0u6rBI04eQ4apt6AdHytCmPaGox-O9WAWM5UsRtIukOpv7ac_PvA7Ec1dedrP22A4NC8plwVnowS81Qx9HG' }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('checkin')) document.getElementById('bk-checkin').value = params.get('checkin');
+    if (params.get('checkout')) document.getElementById('bk-checkout').value = params.get('checkout');
+    if (params.get('guests') && ['1','2','3','4'].includes(params.get('guests'))) document.getElementById('bk-guests').value = params.get('guests');
+    if (params.get('rooms') && ['1','2','3'].includes(params.get('rooms'))) document.getElementById('bk-rooms').value = params.get('rooms');
+    if (params.get('room') && ROOM_DATA[params.get('room')]) document.getElementById('bk-room').value = params.get('room');
+
+    function updateSummary() {
+      const rKey = document.getElementById('bk-room').value;
+      const room = ROOM_DATA[rKey] || ROOM_DATA.executive;
+      const ciStr = document.getElementById('bk-checkin').value;
+      const coStr = document.getElementById('bk-checkout').value;
+      const guests = document.getElementById('bk-guests').value;
+      const roomsCount = parseInt(document.getElementById('bk-rooms').value, 10) || 1;
+      const diff = Math.round((new Date(coStr) - new Date(ciStr)) / (1000 * 60 * 60 * 24));
+      const nights = diff > 0 ? diff : 1;
+      const subtotal = room.rate * nights * roomsCount;
+      const tax = Math.round(subtotal * 0.125);
+      const total = subtotal + tax;
+
+      document.getElementById('sumImg').src = room.img;
+      document.getElementById('sumImg').alt = room.title;
+      document.getElementById('sumTitle').textContent = room.title;
+      document.getElementById('sumRate').textContent = '₦' + room.rate.toLocaleString('en-NG') + ' / night';
+      document.getElementById('sumCheckin').textContent = ciStr;
+      document.getElementById('sumCheckout').textContent = coStr;
+      document.getElementById('sumCalcLabel').textContent = nights + (nights === 1 ? ' night × ' : ' nights × ') + roomsCount + (roomsCount === 1 ? ' room × ₦' : ' rooms × ₦') + room.rate.toLocaleString('en-NG');
+      document.getElementById('sumSubtotal').textContent = '₦' + subtotal.toLocaleString('en-NG');
+      document.getElementById('sumTax').textContent = '₦' + tax.toLocaleString('en-NG');
+      document.getElementById('sumTotal').textContent = '₦' + total.toLocaleString('en-NG');
+
+      document.getElementById('confRoom').textContent = room.title + ' (' + guests + (guests === '1' ? ' Guest)' : ' Guests)');
+      document.getElementById('confTotal').textContent = '₦' + total.toLocaleString('en-NG');
+      document.getElementById('confCheckin').textContent = ciStr + ' · from 14:00';
+      document.getElementById('confCheckout').textContent = coStr + ' · by 12:00';
+    }
+
+    ['bk-checkin', 'bk-checkout', 'bk-room', 'bk-guests', 'bk-rooms'].forEach((id) => {
+      document.getElementById(id).addEventListener('change', updateSummary);
+    });
+    updateSummary();
+
+    (function () {
+      const states = {
+        form: document.getElementById('state-form'),
+        empty: document.getElementById('state-empty'),
+        confirmed: document.getElementById('state-confirmed')
+      };
+      const buttons = document.querySelectorAll('[data-state-btn]');
+      function showState(name) {
+        Object.keys(states).forEach((k) => { states[k].hidden = k !== name; });
+        buttons.forEach((b) => {
+          const active = b.dataset.stateBtn === name;
+          b.className = active
+            ? 'bg-espresso text-soft-white px-3.5 py-2 rounded-sm text-label-md'
+            : 'bg-soft-white border border-espresso/15 text-espresso px-3.5 py-2 rounded-sm text-label-md';
+        });
+      }
+      buttons.forEach((b) => b.addEventListener('click', () => showState(b.dataset.stateBtn)));
+      document.getElementById('guest-booking-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const firstName = (document.getElementById('bk-name').value || 'Guest').trim().split(' ')[0];
+        document.getElementById('confGreeting').textContent = 'We look forward to welcoming you, ' + firstName + '.';
+        document.getElementById('confEmail').textContent = 'Confirmation sent to ' + document.getElementById('bk-email').value;
+        showState('confirmed');
+      });
+    })();
+
+    function toggleConcierge(open) {
+      document.getElementById('conciergePanel').classList.toggle('hidden', !open);
+      document.getElementById('conciergeLauncher').classList.toggle('hidden', open);
+    }
+    function handleConciergeSubmit(e) {
+      e.preventDefault();
+      const i = document.getElementById('conciergeInput');
+      if (!i.value.trim()) return;
+      const c = document.getElementById('conciergeMessages');
+      const u = document.createElement('div');
+      u.className = 'ml-6 bg-espresso text-soft-white rounded-sm p-2.5 text-body-sm';
+      u.textContent = i.value.trim();
+      c.appendChild(u);
+      i.value = '';
+      setTimeout(() => {
+        const r = document.createElement('div');
+        r.className = 'mr-4 bg-soft-white border border-espresso/10 rounded-sm p-2.5 text-body-sm text-espresso';
+        r.textContent = 'Our reception desk is available 24 hours. Complete the form to receive your instant reference number.';
+        c.appendChild(r);
+        c.scrollTop = c.scrollHeight;
+      }, 180);
+    }
+  </script>
+
+
+</body></html>
