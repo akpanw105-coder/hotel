@@ -27,7 +27,7 @@ export function AvailabilityBar() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-soft-white border border-espresso/15 rounded-md shadow-sm p-4 sm:p-5 lg:p-6 grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4 items-end"
+      className="bg-soft-white border border-espresso/12 rounded-sm p-3.5 sm:p-5 lg:p-6 grid grid-cols-2 lg:grid-cols-5 gap-2.5 sm:gap-4 items-end"
     >
       <div>
         <label
@@ -43,7 +43,7 @@ export function AvailabilityBar() {
           min={fmt(today)}
           value={checkin}
           onChange={(e) => setCheckin(e.target.value)}
-          className="w-full px-3 py-2.5 bg-warm-white border border-espresso/20 rounded text-sm text-espresso focus:outline-none focus:border-espresso"
+          className="w-full px-2.5 py-2 sm:px-3 sm:py-2.5 bg-warm-white border border-espresso/20 rounded-sm text-xs sm:text-sm text-espresso focus:outline-none focus:border-espresso"
         />
       </div>
 
@@ -61,7 +61,7 @@ export function AvailabilityBar() {
           min={checkin}
           value={checkout}
           onChange={(e) => setCheckout(e.target.value)}
-          className="w-full px-3 py-2.5 bg-warm-white border border-espresso/20 rounded text-sm text-espresso focus:outline-none focus:border-espresso"
+          className="w-full px-2.5 py-2 sm:px-3 sm:py-2.5 bg-warm-white border border-espresso/20 rounded-sm text-xs sm:text-sm text-espresso focus:outline-none focus:border-espresso"
         />
       </div>
 
@@ -76,7 +76,7 @@ export function AvailabilityBar() {
           id="hero-guests"
           value={guests}
           onChange={(e) => setGuests(e.target.value)}
-          className="w-full px-3 py-2.5 bg-warm-white border border-espresso/20 rounded text-sm text-espresso focus:outline-none focus:border-espresso"
+          className="w-full px-2.5 py-2 sm:px-3 sm:py-2.5 bg-warm-white border border-espresso/20 rounded-sm text-xs sm:text-sm text-espresso focus:outline-none focus:border-espresso"
         >
           <option value="1">1 Adult</option>
           <option value="2">2 Adults</option>
@@ -85,7 +85,7 @@ export function AvailabilityBar() {
         </select>
       </div>
 
-      <div className="col-span-2 sm:col-span-1">
+      <div>
         <label
           htmlFor="hero-room"
           className="block text-[11px] uppercase tracking-wider text-taupe font-medium mb-1.5"
@@ -96,7 +96,7 @@ export function AvailabilityBar() {
           id="hero-room"
           value={room}
           onChange={(e) => setRoom(e.target.value)}
-          className="w-full px-3 py-2.5 bg-warm-white border border-espresso/20 rounded text-sm text-espresso focus:outline-none focus:border-espresso"
+          className="w-full px-2.5 py-2 sm:px-3 sm:py-2.5 bg-warm-white border border-espresso/20 rounded-sm text-xs sm:text-sm text-espresso focus:outline-none focus:border-espresso"
         >
           <option value="executive-suite">Executive Suite — ₦125,000</option>
           <option value="standard-room">Standard Room — ₦85,000</option>
@@ -106,7 +106,7 @@ export function AvailabilityBar() {
 
       <button
         type="submit"
-        className="col-span-2 lg:col-span-1 w-full py-3.5 lg:py-3 px-5 bg-espresso text-warm-white text-xs uppercase tracking-wider font-medium rounded hover:bg-espresso/90 transition-colors cursor-pointer"
+        className="col-span-2 lg:col-span-1 w-full py-3 px-5 bg-espresso text-warm-white text-xs uppercase tracking-[0.14em] font-medium rounded-sm hover:bg-espresso/90 transition-colors cursor-pointer"
       >
         Check Availability
       </button>

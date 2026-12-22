@@ -9,7 +9,7 @@ export default function HomePage() {
     <main>
       {/* Hero with approved reception hall interior photograph */}
       <section className="relative">
-        <div className="relative h-[460px] md:h-[520px] lg:h-[560px] w-full overflow-hidden">
+        <div className="relative h-[380px] sm:h-[420px] md:h-[540px] lg:h-[580px] w-full overflow-hidden">
           <Image
             src="/images/homepage/image_8.png"
             alt="Spacious architectural reception hall of Ekorinim House, Calabar"
@@ -24,23 +24,20 @@ export default function HomePage() {
             priority
             className="md:hidden object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-espresso/80 via-espresso/35 to-espresso/15" />
-          <div className="relative z-10 max-w-7xl mx-auto h-full px-6 lg:px-12 flex flex-col justify-end pb-10 md:pb-16 lg:pb-24">
-            <span className="hidden md:block text-[11px] uppercase tracking-[0.22em] text-cream mb-3">
-              Ekorinim House · Calabar
-            </span>
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] font-medium text-warm-white leading-[1.12] max-w-2xl">
+          <div className="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/40 to-espresso/15" />
+          <div className="relative z-10 max-w-7xl mx-auto h-full px-5 sm:px-6 lg:px-12 flex flex-col justify-end pb-10 sm:pb-12 md:pb-20 lg:pb-24">
+            <h1 className="font-display text-[34px] sm:text-5xl lg:text-[56px] font-medium text-warm-white leading-[1.08] max-w-2xl">
               Contemporary Hospitality.
             </h1>
-            <p className="text-base lg:text-lg text-cream/90 max-w-xl mt-3 leading-relaxed">
+            <p className="text-sm sm:text-base lg:text-lg text-cream/90 max-w-lg mt-2.5 sm:mt-3 leading-relaxed">
               Quiet African luxury in Cross River State. Direct reservations with
               transparent Naira rates, daily breakfast, and complimentary CBQ
               airport transfers.
             </p>
-            <div className="mt-6">
+            <div className="mt-4 sm:mt-6">
               <Link
                 href="/booking"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-warm-white text-espresso text-xs uppercase tracking-wider font-medium rounded hover:bg-cream transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 bg-warm-white text-espresso text-xs uppercase tracking-wider font-medium rounded-sm hover:bg-cream transition-colors"
               >
                 Reserve Your Stay <ArrowRight className="w-4 h-4" />
               </Link>
@@ -49,7 +46,7 @@ export default function HomePage() {
         </div>
 
         {/* Availability Search Panel */}
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-12 mt-4 md:-mt-10 lg:-mt-12 relative z-20">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-12 -mt-5 sm:-mt-8 md:-mt-12 lg:-mt-14 relative z-20">
           <AvailabilityBar />
         </div>
       </section>
